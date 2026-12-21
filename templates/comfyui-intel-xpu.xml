@@ -43,7 +43,7 @@ The exact render device may vary between systems. Verify your Intel GPU render d
 
   <TemplateURL>https://raw.githubusercontent.com/heroeswearkapes/unraid-community-apps/main/templates/comfyui-intel-xpu.xml</TemplateURL>
 
-  <Icon>https://i.imgur.com/RWkoRRZ.png</Icon>
+  <Icon>https://raw.githubusercontent.com/heroeswearkapes/unraid-community-apps/main/icons/comfyui-intel-xpu-icon.png</Icon>
 
   <ExtraParams>--ipc=host</ExtraParams>
 
